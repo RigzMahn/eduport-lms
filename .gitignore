@@ -1,0 +1,36 @@
+# ==============================
+# Eduport LMS Project .gitignore
+# ==============================
+
+# --- 1. Ignore image & media files ---
+assets/images/**/*.jpg
+assets/images/**/*.jpeg
+assets/images/**/*.png
+assets/images/**/*.gif
+assets/images/**/*.mp4
+assets/images/**/*.mp3
+
+# --- 2. Ignore compiled & minified files ---
+assets/css/**/*.min.css
+assets/js/**/*.min.js
+
+# --- 3. Ignore map and cache files ---
+assets/**/*.map
+assets/**/*.cache
+
+# --- 4. Ignore system & environment files ---
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+
+# --- 5. Optional: dependency or build directories (uncomment if present) ---
+# node_modules/
+# dist/
+# build/
+
+# --- 6. IDE/editor folders ---
+.vscode/
+.idea/
+*.swp
